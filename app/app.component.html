@@ -1,0 +1,197 @@
+<form [formGroup]="ntFileUploadDemoForm">
+  <tn-file-upload formControlName="image" [restrictSize]="1" 
+                    [accept]="'image/*'"></tn-file-upload>
+</form>
+ <!-- <tn-file-upload [(ngModel)]="image" (ngModelChange)="getImages($event)" [restrictSize]="4" [hidden]="true"
+                    [accept]="'image/*'" [fontSize]="16" [doNotDisplayFile]="true"></tn-file-upload> -->
+                  
+
+<!-- <div class="container">
+    <hello name="{{ name }}"></hello>
+    <div class="row p-2">
+        <div class="col">
+            <form [formGroup]="ntFileUploadDemoForm">
+                <div class="row">
+                    <div class="col my-4">
+                        <ntfileupload 
+                            [multiple]="multiple" 
+                            [displayfile]="displayfile" 
+                            [displayname]="displayname" 
+                            [maxFileCount]="maxFileCount" 
+                            [displaysize]="displaysize" 
+                            [customupload]="customupload" 
+                            [showCustomRemoveButton]="showCustomRemoveButton" 
+                            [clearFieldAfterCustomUploading]="clearFieldAfterCustomUploading"
+                            [path]="path" 
+                            [size]="size" 
+                            [accept]="accept" 
+                            [uploadLabel]="uploadLabel" 
+                            [removeLabel]="removeLabel" 
+                            (ntCustomGetFile)="CheckFileUpload($event)">
+                        </ntfileupload>
+                    </div>
+                    <div class="col">
+                        <div class="form-group">
+                            <small>&lt;ntfileupload 
+                                <b>[accept]="'{{ntFileUploadDemoForm.controls.accept.value}}'"</b>
+                                &gt;&lt;/ntfileupload&gt;
+                            </small>
+                            <input 
+                                type="text" 
+                                class="form-control w-100" 
+                                formControlName="accept" 
+                                name="accept" 
+                                placeholder="Accept Files">
+                        </div>
+                        <div class="form-group">
+                            <small>&lt;ntfileupload 
+                                <b>[uploadLabel]="'{{ntFileUploadDemoForm.controls.uploadLabel.value}}'"</b>
+                                &gt;&lt;/ntfileupload&gt;
+                            </small>
+                            <input 
+                                type="text" 
+                                class="form-control w-100" 
+                                formControlName="uploadLabel" 
+                                name="uploadLabel" 
+                                placeholder="Change Upload Button Text">
+                        </div>
+                        <div class="form-group">
+                            <small>
+                                &lt;ntfileupload 
+                                <b>[removeLabel]="'{{ntFileUploadDemoForm.controls.removeLabel.value}}'"</b>
+                                &gt;&lt;/ntfileupload&gt;
+                            </small>
+                            <input 
+                                type="text" 
+                                class="form-control w-100" 
+                                formControlName="removeLabel" 
+                                name="removeLabel" 
+                                placeholder="Change Remove Button Text">
+                        </div>
+                        <div class="checkbox">
+                            <small>
+                                &lt;ntfileupload 
+                                    <b>[multiple]="{{ntFileUploadDemoForm.controls.multiple.value}}"</b>
+                                &gt;&lt;  /ntfileupload&gt;
+                            </small>
+                            <label class="w-100">
+                                <input 
+                                    type="checkbox" 
+                                    formControlName="multiple" 
+                                    name="multiple"> Mulitple (Whether or not to select multiple file. Default: False)
+                            </label>
+                        </div>
+                        <div class="form-group" *ngIf="ntFileUploadDemoForm.controls.multiple.value">
+                            <small>&lt;ntfileupload 
+                                <b>[maxFileCount]="'{{ntFileUploadDemoForm.controls.maxFileCount.value}}'"</b>
+                                &gt;&lt;/ntfileupload&gt;
+                            </small>
+                            <input 
+                                type="text" 
+                                class="form-control w-100" 
+                                formControlName="maxFileCount" 
+                                name="maxFileCount" 
+                                placeholder="Max Number of Files">
+                        </div>
+                        <div class="checkbox">
+                            <small>&lt;ntfileupload 
+                                <b>[displayfile]="{{ntFileUploadDemoForm.controls.displayfile.value}}"</b>
+                                &gt;&lt;/ntfileupload&gt;
+                            </small>
+                            <label class="w-100">
+                                <input 
+                                    type="checkbox" 
+                                    formControlName="displayfile" 
+                                    name="displayfile"> Should Display File (Whether or not to Display Selected file/s. Default: true)
+                            </label>
+                        </div>
+                        <div class="checkbox">
+                            <small>&lt;ntfileupload 
+                                <b>[displayname]="{{ntFileUploadDemoForm.controls.displayname.value}}"</b>
+                                &gt;&lt;/ntfileupload&gt;
+                            </small>
+                            <label class="w-100">
+                                <input 
+                                    type="checkbox" 
+                                    formControlName="displayname" 
+                                    name="displayname"> Should Display Name of File (Whether or not to Display Name of Selected file/s. Default: true)
+                            </label>
+                        </div>
+                        <div class="checkbox">
+                            <small>&lt;ntfileupload 
+                                <b>[displaysize]="{{ntFileUploadDemoForm.controls.displaysize.value}}"</b>
+                                &gt;&lt;/ntfileupload&gt;
+                            </small>
+                            <label class="w-100">
+                                <input 
+                                    type="checkbox" 
+                                    formControlName="displaysize" 
+                                    name="displaysize"> Should Display File Size (Whether or not to Display Size of Selected file/s. Default: true)
+                            </label>
+                        </div>
+                        <div class="checkbox">
+                            <small>&lt;ntfileupload 
+                                <b>[showCustomRemoveButton]=
+                                    "{{ntFileUploadDemoForm.controls.showCustomRemoveButton.value}}"</b>
+                                &gt;&lt;/ntfileupload&gt;
+                            </small>
+                            <label class="w-100">
+                                <input 
+                                    type="checkbox" 
+                                    formControlName="showCustomRemoveButton" 
+                                    name="showCustomRemoveButton"> Should Display Single Remove button (Whether or not to Display Remove button for each Selected file. Default: true)
+                            </label>
+                        </div>
+                        <div class="checkbox">
+                            <small>&lt;ntfileupload 
+                                <b>[customupload]="{{ntFileUploadDemoForm.controls.customupload.value}}"</b>
+                                &gt;&lt;/ntfileupload&gt;
+                            </small>
+                            <label class="w-100">
+                                <input 
+                                    type="checkbox" 
+                                    formControlName="customupload" 
+                                    name="customupload"> Do You want to use custom upload (Whether or not to use your custom method to get/upload file. Default: false)
+                            </label>
+                            <small class="w-100" *ngIf="ntFileUploadDemoForm.controls.customupload.value">
+                                Note: (ntCustomGetFile)="yourFunctionInComponent($event)"
+                                <br>
+                                You will recieve selected File/s
+                            </small>
+                        </div>
+                        <div class="form-group mt-4" *ngIf="ntFileUploadDemoForm.controls.customupload.value">
+                            <small>&lt;ntfileupload 
+                                <b>[path]="'{{ntFileUploadDemoForm.controls.path.value}}'"</b>
+                                &gt;&lt;/ntfileupload&gt;
+                            </small>
+                            <input 
+                                type="text" 
+                                class="form-control w-100" 
+                                formControlName="path" 
+                                name="path" 
+                                placeholder="Enter Path to upload">
+                        </div>
+                        <div class="checkbox" *ngIf="ntFileUploadDemoForm.controls.customupload.value">
+                            <small>&lt;ntfileupload 
+                                <b>
+                                    [clearFieldAfterCustomUploading]=
+                                    "{{ntFileUploadDemoForm.controls.clearFieldAfterCustomUploading.value}}"
+                                </b>
+                                    &gt;&lt;/ntfileupload&gt;
+                            </small>
+                            <label class="w-100">
+                                <input 
+                                    type="checkbox" 
+                                    formControlName="clearFieldAfterCustomUploading" 
+                                    name="clearFieldAfterCustomUploading"> Should Display clear Field After Uploading
+                            </label>
+                            <small class="w-100" *ngIf="ntFileUploadDemoForm.controls.clearFieldAfterCustomUploading.value">
+                                Note: Provide a model which contains boolean value. Soon after your api returns success, set model to true. This will reset ntFileUploader.
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div> -->

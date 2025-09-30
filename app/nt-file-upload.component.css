@@ -1,0 +1,92 @@
+.tn-i-d-m-b {
+  position: relative;
+}
+
+.tn-i-d-m-b .tn-i-d-b {
+  width: 120px;
+  display: inline-block;
+  text-align: center;
+  vertical-align: top;
+  padding: 10px;
+  position: relative;
+}
+
+.tn-i-d-m-b .tn-i-d-b img {
+    width: 100%;
+    height: 75px;
+}
+.nt-err-msg{
+    color: red;
+}
+.nt-btn{
+    border-radius: 5px;
+    box-shadow: none;
+    border: 1px solid #e11246;
+    color: #e11246;
+    text-transform: uppercase;
+    min-width: 100px;
+    min-height: 40px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-align: center;
+    margin: 10px;
+    background: #fff;
+}
+.nt-btn:hover, .nt-btn:focus{
+    background: #e11246;
+    color: #fff;
+}
+.ntSingleCustomRemove{
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 50%;
+    background: rgba(0,0,0,.5);
+    display: block;
+    padding: 1px 5px;
+    font-size: small;
+    color: #fff;
+    cursor: pointer;
+}
+.tn-i-d-m-i {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+}
+.tn-i-d-m-i button {
+  border: 2px solid gray;
+  color: gray;
+  background-color: white;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.tn-i-d-m-i input[type=file] {
+  position: absolute;
+    left: 0;
+    top: 0;
+    height: 50px;
+    opacity: 0;
+    width: 162px;
+  cursor: pointer;
+}
+fab-upload-file {
+	width: 70px;
+	height: 70px;
+  display: flex;
+	cursor: pointer;
+	align-items: center;
+	border-radius: 100%;
+	justify-content: center;
+	background-color: #ecf0f1;
+  box-shadow: 5px 5px 5px 0px rgba(0,0,0,0.75);
+	-moz-box-shadow: 5px 5px 5px 0px rgba(0,0,0,0.75);
+	-webkit-box-shadow: 5px 5px 5px 0px rgba(0,0,0,0.75);
+}
+
+.upload-icon{width:10px;height:10px;position:relative;color:#2c3e50;background-color:currentColor;}
+.upload-icon:before,.upload-icon:after{content:"";display:block;position:absolute;}
+.upload-icon:before{bottom:100%;margin-left:-7.5px;border-bottom:12px solid currentColor;border-left:12px solid transparent;border-right:12px solid transparent;}
+.upload-icon:after{top:100%;left:-95%;width:300%;height:2px;margin-top:5px;position:absolute;background-color:currentColor;}

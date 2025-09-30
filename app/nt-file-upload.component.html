@@ -1,0 +1,26 @@
+<!-- 
+<div class="tn-i-d-m-b">
+    <div class="tn-i-d-m-i">
+  <button>Upload file<span *ngIf="multiple">s</span></button>
+  <input type="file" #ntFileUploader (change)="ntImportFile($event)" [multiple]="multiple" [size]="size" [accept]="accept" name="ntFileUploader">
+    </div>
+<button (click)="ntUploadAll()" *ngIf="images.length != 0 && !customupload" class="nt-btn">{{ntUploadAllText}}</button>
+<button (click)="ntRemoveAll()" *ngIf="images.length != 0" class="nt-btn">{{ntClearAllText}}</button>
+<p *ngIf="msg" class="nt-err-msg">{{msg}}</p>
+    <div *ngFor="let image of images;let i = index;" class="tn-i-d-b">
+        <img [src]="image.url" *ngIf="displayfile">
+        <p style="text-align: center; word-wrap: break-word;margin:0;">
+            <small *ngIf="displayname">{{image.name}}</small><small *ngIf="displaysize"> ({{image.size | number}} Bytes)</small>
+            <small *ngIf="image.status != ''">[{{image.status}}]</small>
+        </p>
+        <span (click)="ntUpload(i)" *ngIf="!customupload">&#8687;</span>
+
+<div class="fab-upload-file">
+  <div class="upload-icon"></div>
+</div>
+
+        <span (click)="ntRemove(i)" *ngIf="showCustomRemoveButton" class="ntSingleCustomRemove">
+          X
+          </span>
+    </div>
+</div> -->
